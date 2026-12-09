@@ -8,3 +8,11 @@ aktif_ilanlar = [
 
 def ilanlari_listele():
     return aktif_ilanlar
+
+def ilanlari_filtrele(sehir=None, calisma_sekli=None):
+    sonuclar = aktif_ilanlar
+    if sehir:
+        sonuclar = [ilan for ilan in sonuclar if ilan["sehir"].lower() == sehir.lower()]
+    if calisma_sekli:
+        sonuclar = [ilan for ilan in sonuclar if ilan["calisma_sekli"].lower() == calisma_sekli.lower()]
+    return sonuclar

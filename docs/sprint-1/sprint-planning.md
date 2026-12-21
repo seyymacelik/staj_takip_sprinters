@@ -5,43 +5,72 @@
 
 - Proje: Staj Takip Platformu
 - Ekip: SPRINTERS
+- Sprint: 1
 - Scrum Master: Elif Nur Sönmez
-- Jira Görev No: SSTP-25
+- Product Owner: Ceyda Tatar
+- Jira Epic: SSTP-3
+- Jira Görevi: SSTP-25
 - Planlanan Başlangıç: 28.10.2026
 - Planlanan Bitiş: 10.11.2026
 
 ## Sprint Hedefi
 
-Staj Takip Platformunun kullanıcı yönetimi, rol bazlı
-yetkilendirme ve staj ilanı yönetimi için temel
-altyapısının oluşturulması.
+Kullanıcı, rol ve ilan yönetimi modüllerinin
+geliştirilmesi ve Staj Takip Platformunun temel
+işlevlerinin oluşturulması.
 
-## Sprint Görevleri
+## Sprint Kapsamı
+
+- Kullanıcı kayıt ve giriş işlemleri
+- Kullanıcı rollerinin tanımlanması
+- Rol bazlı yetkilendirme
+- Şirket kaydı
+- Staj ilanı oluşturma ve onaylama
+- Staj ilanlarının düzenlenmesi ve silinmesi
+- İlan listeleme ve filtreleme
+
+## Kullanıcı Rolleri
+
+- Öğrenci
+- Akademik danışman
+- Şirket yetkilisi
+- Koordinatör
+
+## Sprint Backlog ve Görev Dağılımı
 
 | Jira ID | Görev | Sorumlu |
 | --- | --- | --- |
-| SSTP-18 | Kullanıcı kayıt ve giriş | Şeyma Çelik |
+| SSTP-18 | Kullanıcı kayıt ve giriş işlemlerinin geliştirilmesi | Şeyma Çelik |
 | SSTP-19 | Kullanıcı rollerinin tanımlanması | Gülbahar Kırğın |
-| SSTP-20 | Rol bazlı erişim kontrolü | Gülbahar Kırğın |
-| SSTP-21 | İlan oluşturma ve düzenleme | Rojat Yündemli |
-| SSTP-22 | İlan listeleme ve filtreleme | Beyza Karabulut |
-| SSTP-23 | İlan silme işlemleri | Beyza Karabulut |
-| SSTP-24 | Proje gereksinimleri | Ceyda Tatar |
-| SSTP-25 | Sprint yönetimi | Elif Nur Sönmez |
+| SSTP-20 | Rol bazlı yetkilendirme sisteminin oluşturulması | Gülbahar Kırğın |
+| SSTP-21 | Staj ilanı oluşturma ve düzenleme | Rojat Yündemli |
+| SSTP-22 | Staj ilanlarının listelenmesi ve görüntülenmesi | Beyza Karabulut |
+| SSTP-23 | Staj ilanı silme ve ilan yönetimi testleri | Beyza Karabulut |
+| SSTP-24 | Gereksinimler, backlog önceliklendirme ve kabul kriterleri | Ceyda Tatar |
+| SSTP-25 | Sprint planlama, Jira takibi, toplantılar ve ekip koordinasyonu | Elif Nur Sönmez |
+
+## Hata Senaryoları
+
+| Jira ID | Senaryo | Sorumlu |
+| --- | --- | --- |
+| SSTP-45 | Geçersiz şifre ile sisteme giriş yapılabilmesi | Şeyma Çelik |
+| SSTP-46 | Öğrencinin firma yetkilerine erişebilmesi | Gülbahar Kırğın |
+| SSTP-47 | Geçmiş tarihli staj ilanı oluşturulabilmesi | Beyza Karabulut |
 
 ## Scrum Master Sorumlulukları
 
-- Sprint planlama sürecinin yürütülmesi.
+- Sprint planının takip edilmesi.
+- Ekip toplantılarının organize edilmesi.
+- Jira görev durumlarının takip edilmesi.
 - Ekip içi koordinasyonun sağlanması.
-- Jira üzerinden görevlerin takip edilmesi.
-- İlerleme durumunun değerlendirilmesi.
-- Karşılaşılan engellerin kayıt altına alınması.
-- Sprint değerlendirme sürecinin yürütülmesi.
+- Engellerin belirlenmesi ve kayıt altına alınması.
 
-## Beklenen Sprint Çıktıları
+## Kabul Kriterleri
 
-- Kullanıcı kayıt ve giriş modülü.
-- Rol bazlı yetkilendirme altyapısı.
-- Staj ilanı yönetim modülü.
-- Proje gereksinim dokümantasyonu.
-- Sprint yönetimi ve koordinasyon kayıtları.
+Sprint planı, toplantılar, engeller ve Jira
+durumlarının takip edilmesi.
+
+## Jira Referansları
+
+- https://seyycelik-232211006.atlassian.net/browse/SSTP-3
+- https://seyycelik-232211006.atlassian.net/browse/SSTP-25

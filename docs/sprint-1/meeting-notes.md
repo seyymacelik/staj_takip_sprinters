@@ -41,14 +41,6 @@
 Kimlik doğrulama, erişim kontrolü ve ilan tarihi
 doğrulaması takip edilmesi gereken teknik alanlardır.
 
-## Toplantı Tutanağı
-
-- Toplantı tarihi:
-- Katılımcılar:
-- Alınan kararlar:
-- Karşılaşılan engeller:
-- Aksiyonlar:
-
 ## Jira Referansı
 
 https://seyycelik-232211006.atlassian.net/browse/SSTP-25

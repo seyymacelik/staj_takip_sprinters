@@ -16,3 +16,9 @@ def ilanlari_filtrele(sehir=None, calisma_sekli=None):
     if calisma_sekli:
         sonuclar = [ilan for ilan in sonuclar if ilan["calisma_sekli"].lower() == calisma_sekli.lower()]
     return sonuclar
+
+def ilani_sil(ilan_id):
+    global aktif_ilanlar
+    onceki_sayi = len(aktif_ilanlar)
+    aktif_ilanlar = [ilan for ilan in aktif_ilanlar if ilan["id"] != ilan_id]
+    return len(aktif_ilanlar) < onceki_sayi

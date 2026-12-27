@@ -1,6 +1,6 @@
 """SSTP-58: PDF yükleme ve doğrulama modülü (bellek içi prototip)."""
 
-MAX_PDF_BOYUT_BAYT = 5 * 1024 * 1024  # 5 MB
+MAX_PDF_BOYUT_BAYT = 10 * 1024 * 1024  # 10 MB
 YUKLENEN_PDFLER = {}
 
 

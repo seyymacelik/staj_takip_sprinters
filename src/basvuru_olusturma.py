@@ -11,8 +11,12 @@ def basvuru_olustur(ogrenci_no, ilan_id, belge_url=None):
     if not ogrenci_no:
         raise ValueError("Öğrenci numarası boş olamaz.")
 
+       ilan_anahtar = str(ilan_id).strip()
     for mevcut in basvurular:
-        if mevcut["ogrenci_no"] == ogrenci_no and mevcut["ilan_id"] == ilan_id:
+        if (
+            mevcut["ogrenci_no"] == ogrenci_no
+            and str(mevcut["ilan_id"]).strip() == ilan_anahtar
+        ):
             raise ValueError("Bu staj ilanına daha önce başvuru yapılmış.")
 
     yeni_id = max((b["id"] for b in basvurular), default=0) + 1

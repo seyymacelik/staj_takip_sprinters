@@ -34,7 +34,7 @@ Belirlenen kriterler, geliştirme ve test aşamalarında sistemin beklenen davra
 - Öğrenci, başvuruya açık staj ilanlarına başvurabilmelidir.
 - Başvuru işlemi için gerekli alanlar eksiksiz doldurulmalıdır.
 - Aynı aktif dönem içerisinde aynı ilana birden fazla aktif başvuru yapılması engellenmelidir.
-- Başvuru işlemi tamamlandığında başvuru kaydı sistemde oluşturulmalıdır.
+- Başvuru ilk oluşturulduğunda Taslak, değerlendirmeye gönderildiğinde Beklemede olarak kaydedilmelidir.
 - Öğrenci yalnızca kendi başvurularına erişebilmelidir.
 
 ## 5. Firmanın Başvuruları Görüntülemesi Kabul Kriterleri
@@ -57,7 +57,14 @@ Belirlenen kriterler, geliştirme ve test aşamalarında sistemin beklenen davra
 - Geçersiz durum geçişlerine izin verilmemelidir.
 - Yetkisi olmayan kullanıcıların onay veya ret işlemi yapması engellenmelidir.
 
-## 7. Öğrencinin Başvuru Sonucunu Görüntülemesi Kabul Kriterleri
+## 7. Akademik Danışman Onay ve Ret Kriterleri (SSTP-7)
+
+- Akademik danışman yalnızca kendisine atanmış öğrencilerin başvurularını görüntüleyebilmelidir.
+- Uygun başvuruyu onaylayabilmeli veya gerekçesini belirterek reddedebilmelidir.
+- Ret gerekçesi kaydedilmeli, karar öğrenciye görüntülenebilmelidir.
+- Yetkisi olmayan danışmanın işlemi engellenmelidir.
+
+## 8. Öğrencinin Başvuru Sonucunu Görüntülemesi Kabul Kriterleri
 
 **İlgili Jira Görevi:** SSTP-30 – Öğrencinin başvuru sonucunu görüntülemesi
 
@@ -67,7 +74,7 @@ Belirlenen kriterler, geliştirme ve test aşamalarında sistemin beklenen davra
 - Öğrenci başka öğrencilere ait başvuru sonuçlarına erişememelidir.
 - Başvuru durumu değiştiğinde güncel durum sistemde gösterilmelidir.
 
-## 8. Süreç Testi Kabul Kriterleri
+## 9. Süreç Testi Kabul Kriterleri
 
 **İlgili Jira Görevi:** SSTP-31 – Tüm sürecin test edilmesi
 
@@ -80,7 +87,7 @@ Belirlenen kriterler, geliştirme ve test aşamalarında sistemin beklenen davra
 - Öğrencinin yalnızca kendi başvuru sonuçlarını görüntüleyebildiği kontrol edilmelidir.
 - Yetkisiz erişim ve geçersiz durum geçişi senaryoları test edilmelidir.
 
-## 9. Genel Kabul Koşulları
+## 10. Genel Kabul Koşulları
 
 Sprint 2 kapsamındaki başvuru ve onay sürecinin kabul edilebilmesi için:
 
@@ -92,8 +99,8 @@ Sprint 2 kapsamındaki başvuru ve onay sürecinin kabul edilebilmesi için:
 6. Öğrenciler başvuru sonuçlarını görüntüleyebilmelidir.
 7. Yetkisiz erişim ve geçersiz işlemler engellenmelidir.
 
-## 10. Sonuç
+## 11. Sonuç
 
 Bu dokümanda belirtilen kabul kriterleri, Sprint 2 kapsamında geliştirilecek başvuru ve onay sürecinin beklenen davranışlarını tanımlamaktadır.
 
-Kriterler geliştirme ve test aşamalarında referans olarak kullanılacaktır. Bu dokümanın
+Kriterleri, ders kapsamında hazırladığımız varsayımsal proje ve örnek test senaryoları için referans olarak kullanıyoruz. Kabul kriterlerinin tanımlanması, gerçek bir uygulamanın geliştirilmiş veya test edilmiş olduğu anlamına gelmez.

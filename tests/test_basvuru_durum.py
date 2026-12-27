@@ -1,4 +1,4 @@
-﻿# SSTP-49: Onaylanan Başvurunun Öğrenci Ekranında Güncellenmesi Testi
+﻿# SSTP-49: Onaylanan Başvurunun Öğrenci Ekranında Güncellenmesi ve Hotfix Regresyon Testi
 
 import os
 import sys
@@ -20,6 +20,18 @@ class TestBasvuruDurum(unittest.TestCase):
         sonuc = basvuru_durumlarini_getir("2026002")
         self.assertEqual(len(sonuc), 1)
         self.assertEqual(sonuc[0]["durum"], "Onaylandı")
+
+    def test_string_id_ile_onaylanan_basvuru_guncellenir(self):
+        kayit = basvuru_olustur("2026002", 2)
+        basvuru_durumu_guncelle(f" {kayit['id']} ", " Onaylandı ")
+        sonuc = basvuru_durumlarini_getir("2026002")
+        self.assertEqual(sonuc[0]["durum"], "Onaylandı")
+
+    def test_kesinlesmis_basvuru_durumu_degistirilemez(self):
+        kayit = basvuru_olustur("2026002", 2)
+        basvuru_durumu_guncelle(kayit["id"], "Onaylandı")
+        with self.assertRaises(ValueError):
+            basvuru_durumu_guncelle(kayit["id"], "Beklemede")
 
     def test_gecersiz_durum_hata_verir(self):
         kayit = basvuru_olustur("2026002", 2)

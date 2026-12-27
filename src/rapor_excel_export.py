@@ -1,10 +1,40 @@
-﻿# SSTP-61 & SSTP-71: Staj Raporu Excel (CSV/UTF-8-SIG) Dışa Aktarım ve Veri Bütünlüğü Modülü
+﻿# SSTP-61 & SSTP-71: Staj Raporu Excel (CSV/UTF-8-SIG) Dışa Aktarım, Yetki ve Veri Bütünlüğü Modülü
 
 import csv
 import io
 from datetime import date, datetime
 
 SUTUNLAR = ["ogrenci_no", "ad_soyad", "firma", "durum", "gun"]
+YETKILI_ROLLER = {"koordinator", "danisman", "akademik_danisman", "admin", "yonetici"}
+
+
+def _rol_normallestir(rol):
+    cevirme = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
+    return str(rol).strip().translate(cevirme).lower()
+
+
+def yetki_dogrula(kullanici_rolu, kayitlar=None, kullanici_ogrenci_no=None, istenen_ogrenci_no=None):
+    if kullanici_rolu is None or not str(kullanici_rolu).strip():
+        raise PermissionError("Dışa aktarım için kullanıcı yetkisi (rol) doğrulanmalıdır.")
+
+    rol = _rol_normallestir(kullanici_rolu)
+    if rol in YETKILI_ROLLER:
+        return True
+
+    if rol == "ogrenci":
+        if kullanici_ogrenci_no is None or not str(kullanici_ogrenci_no).strip():
+            raise PermissionError("Öğrenci rolüyle dışa aktarım için öğrenci numarası doğrulanmalıdır.")
+        kendi_no = str(kullanici_ogrenci_no).strip()
+        if istenen_ogrenci_no is not None and str(istenen_ogrenci_no).strip():
+            if str(istenen_ogrenci_no).strip() != kendi_no:
+                raise PermissionError("Öğrenci başka bir öğrencinin kayıtlarını dışa aktaramaz.")
+        if kayitlar is not None:
+            for kayit in kayitlar:
+                if str(kayit.get("ogrenci_no", "")).strip() != kendi_no:
+                    raise PermissionError("Öğrenci yalnızca kendi staj kayıtlarını dışa aktarabilir.")
+        return True
+
+    raise PermissionError(f"'{kullanici_rolu}' rolü rapor dışa aktarım yetkisine sahip değildir.")
 
 
 def _tarih_cozumle(deger):
@@ -69,7 +99,14 @@ def excel_icerik_olustur(
     baslangic_tarihi=None,
     bitis_tarihi=None,
     ayirici=";",
+    kullanici_rolu=None,
+    kullanici_ogrenci_no=None,
 ):
+    yetki_dogrula(
+        kullanici_rolu,
+        kullanici_ogrenci_no=kullanici_ogrenci_no,
+        istenen_ogrenci_no=ogrenci_no,
+    )
     kayitlari_dogrula(kayitlar)
     filtrelenmis = kayitlari_filtrele(
         kayitlar,
@@ -77,6 +114,12 @@ def excel_icerik_olustur(
         ogrenci_no=ogrenci_no,
         baslangic_tarihi=baslangic_tarihi,
         bitis_tarihi=bitis_tarihi,
+    )
+    yetki_dogrula(
+        kullanici_rolu,
+        kayitlar=filtrelenmis,
+        kullanici_ogrenci_no=kullanici_ogrenci_no,
+        istenen_ogrenci_no=ogrenci_no,
     )
     tampon = io.StringIO()
     yazici = csv.DictWriter(tampon, fieldnames=SUTUNLAR, delimiter=ayirici, lineterminator="\n")
@@ -95,7 +138,14 @@ def excel_disa_aktar(
     ogrenci_no=None,
     baslangic_tarihi=None,
     bitis_tarihi=None,
+    kullanici_rolu=None,
+    kullanici_ogrenci_no=None,
 ):
+    yetki_dogrula(
+        kullanici_rolu,
+        kullanici_ogrenci_no=kullanici_ogrenci_no,
+        istenen_ogrenci_no=ogrenci_no,
+    )
     if not dosya_yolu or not str(dosya_yolu).strip():
         raise ValueError("Geçerli bir dosya yolu belirtilmelidir.")
 
@@ -105,6 +155,8 @@ def excel_disa_aktar(
         ogrenci_no=ogrenci_no,
         baslangic_tarihi=baslangic_tarihi,
         bitis_tarihi=bitis_tarihi,
+        kullanici_rolu=kullanici_rolu,
+        kullanici_ogrenci_no=kullanici_ogrenci_no,
     )
     with open(dosya_yolu, "w", encoding="utf-8-sig", newline="") as f:
         f.write(icerik)

@@ -1,4 +1,4 @@
-﻿# SSTP-27: Öğrenci Staj Başvurusu Oluşturma Modülü
+# SSTP-27: Öğrenci Staj Başvurusu Oluşturma Modülü
 
 basvurular = []
 
@@ -11,7 +11,7 @@ def basvuru_olustur(ogrenci_no, ilan_id, belge_url=None):
     if not ogrenci_no:
         raise ValueError("Öğrenci numarası boş olamaz.")
 
-       ilan_anahtar = str(ilan_id).strip()
+    ilan_anahtar = str(ilan_id).strip()
     for mevcut in basvurular:
         if (
             mevcut["ogrenci_no"] == ogrenci_no

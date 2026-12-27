@@ -1,4 +1,4 @@
-﻿# SSTP-27: Öğrenci Staj Başvurusu Oluşturma Modülü
+# SSTP-27: Öğrenci Staj Başvurusu Oluşturma Modülü
 
 basvurular = []
 

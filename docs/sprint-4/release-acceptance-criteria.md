@@ -40,8 +40,9 @@ Jira gereksinimlerini prototip dosyaları ve otomatik testlerle karşılaştırd
 - [x] Otomatik test sonuçları değerlendirildi.
 - [x] Jira ve GitHub kayıtları karşılaştırıldı.
 - [x] Sprint 4 düzeltme PR'ı (#25) incelendi ve birleştirildi.
-- [ ] Nihai develop → main PR'ı incelenip birleştirilecek ve ana dal testleri tekrar doğrulanacak.
+- [x] Önceki teslim sürümü [PR #27](https://github.com/seyymacelik/staj_takip_sprinters/pull/27) ile main dalına alındı.
+- [ ] Son dokümantasyon düzenlemeleri için ayrı ekip incelemesi ve CI doğrulaması bekleniyor.
 
 ## 4. Yayın kararı
 
-Eğitim amaçlı prototipin incelenen kapsamı için final teslim hazırlığı yapılabilir. Nihai akademik teslim onayı, main dalına aktarım ve son otomatik kontrol tamamlandıktan sonra verilecektir. Senaryo düzeyinde kalan işlevler gerçek uygulama kabulü veya üretim yayını olarak gösterilmemelidir.
+Eğitim amaçlı prototipin incelenen kapsamı için final teslim hazırlığı yapılabilir. Nihai akademik teslim onayı, son dokümantasyon düzenlemeleri ekip tarafından incelendikten ve güncel otomatik kontroller doğrulandıktan sonra verilecektir. Senaryo düzeyinde kalan işlevler gerçek uygulama kabulü veya üretim yayını olarak gösterilmemelidir.

@@ -28,6 +28,7 @@
 - [x] [PR #26](https://github.com/seyymacelik/staj_takip_sprinters/pull/26): yayın kabul kriterleri ile kontrol listesi develop dalına alındı.
 - [x] [Son develop CI](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52156478599): örnek 107 otomatik test başarılı.
 - [ ] Son belge düzenlemeleri ekip incelemesinden geçirilecek.
-- [ ] Nihai develop → main aktarımı ekip onayı sonrasında yapılacak.
+- [x] [PR #27](https://github.com/seyymacelik/staj_takip_sprinters/pull/27): önceki Sprint 3–4 teslim sürümü main dalına birleştirildi.
+- [ ] Son dokümantasyon düzenlemelerinin develop dalına alınması için ekip incelemesi bekleniyor.
 
 Üretim yayını bu akademik çalışmanın kapsamında değildir.

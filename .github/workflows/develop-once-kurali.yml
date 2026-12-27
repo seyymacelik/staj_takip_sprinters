@@ -1,0 +1,23 @@
+name: Develop Once Kurali
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  develop-kontrolu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Degisiklikler develop'ta mi
+        run: |
+          git fetch origin develop
+          if git merge-base --is-ancestor HEAD origin/develop; then
+            echo "Tamam: degisiklikler develop'ta."
+          else
+            echo "Bu degisiklikler develop'ta yok. Once develop'a PR ile alin."
+            exit 1
+          fi

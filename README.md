@@ -32,14 +32,14 @@ sunma amacı taşımamaktadır.
 
 **Ekip Adı: SPRINTERS**
 
-| Ekip Üyesi |
-| --- |
-| Şeyma Çelik |
-| Gülbahar Kırğın |
-| Beyza Karabulut |
-| Ceyda Tatar |
-| Rojat Yündemli |
-| Elif Nur Sönmez |
+| Ekip Üyesi | Sprint 1–3 | Sprint 4 |
+| --- | --- | --- |
+| Şeyma Çelik | Developer | Developer |
+| Gülbahar Kırğın | Developer | Product Owner |
+| Beyza Karabulut | Developer / Test | Scrum Master |
+| Ceyda Tatar | Product Owner | Developer / Test |
+| Rojat Yündemli | Developer | Developer |
+| Elif Nur Sönmez | Scrum Master | Developer |
 
 Ekip üyelerinin sprint bazındaki görevleri, sorumlulukları ve
 Scrum rolleri ilgili sprint planlama dokümanlarında belirtilmiştir.
@@ -97,12 +97,12 @@ Görevlerin takibi, önceliklendirilmesi ve sprint yönetimi Jira
 
 ## 6. Sprint Planı
 
-| Sprint | Kapsam |
-| --- | --- |
-| Sprint 1 | Kullanıcı, rol ve staj ilanı yönetimi |
-| Sprint 2 | Staj başvuruları ve başvuru değerlendirme |
-| Sprint 3 | Staj takibi ve değerlendirme süreçleri |
-| Sprint 4 | Raporlama, bildirimler ve yayın hazırlığı |
+| Sprint | Planlanan tarih (2026) | Kapsam |
+| --- | --- | --- |
+| Sprint 1 | 28 Ekim – 10 Kasım | Kullanıcı, rol ve staj ilanı yönetimi (SSTP-3) |
+| Sprint 2 | 12–24 Kasım | Staj başvuruları ve başvuru değerlendirme (SSTP-5) |
+| Sprint 3 | 29 Kasım – 7 Aralık | Staj takibi ve değerlendirme (SSTP-9) |
+| Sprint 4 | 7–15 Aralık | Raporlama, bildirimler ve yayın hazırlığı (SSTP-11) |
 
 Her sprint kapsamında gereksinimler, görev dağılımları,
 kabul kriterleri, hata senaryoları ve sprint değerlendirmeleri
@@ -158,7 +158,12 @@ benimsenmiştir.
 | develop | Geliştirme çalışmalarının birleştirilmesi |
 | feature/sprint-1-auth-roles | Sprint 1 çalışmaları |
 | feature/sprint-2-applications | Sprint 2 çalışmaları |
+| feature/sprint-3-internship-tracking | Sprint 3 çalışmaları |
 | feature/sprint-4-reporting | Sprint 4 çalışmaları |
+| docs/sprint-4-release-review | Yayın kabul kriterleri ve kontrol listesi |
+| docs/final-documentation-review | Akademik teslim öncesi dokümantasyon düzenlemeleri |
+| ci/github-actions | CI yapılandırması |
+| fix/* | Hata ve bakım düzeltmeleri |
 | hotfix/* | Tespit edilen hataların düzeltilmesi |
 
 Geliştirme çalışmalarının feature branch'lerinde yürütülmesi,
@@ -229,10 +234,11 @@ doğrulama ve raporlama süreçleri ele alınmıştır.
 Test sonuçları ve hata kayıtları ilgili Jira görevleri ve
 GitHub dosyaları üzerinden takip edilmektedir.
 
+Ders için seçilen üç temel test senaryosu: kalan staj günü hesabı (birim), firma onayı ve durum takibi (entegrasyon), uçtan uca staj başvurusu (sistem). Çalıştırılmamış senaryolar test planı olarak değerlendirilir. [Son develop CI sonucu](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52156478599) 107 başarılı örnek otomatik testtir; tam bir çalışan uygulamanın kabulü değildir.
+
 ## 13. Hata Yönetimi
 
-Proje kapsamında tespit edilen hatalar Jira üzerinde Bug
-kayıtları oluşturularak takip edilmektedir.
+Proje kapsamında örnek hata senaryoları ve prototipte gözlemlenen bulgular Jira üzerinde Bug kayıtlarıyla takip edilmektedir. Doğrulanmamış senaryolar gerçek hata veya başarılı regresyon testi olarak gösterilmez.
 
 Hata yönetiminde aşağıdaki bilgiler esas alınmaktadır:
 
@@ -283,9 +289,12 @@ bir ticari yazılım projesinin kesin maliyetini temsil etmez.
 - [Kaynak Kodlar](src/)
 - [Test Dosyaları](tests/)
 
-Sprint dokümanlarında görev dağılımları, sprint hedefleri,
-gereksinimler, kabul kriterleri, toplantı kayıtları ve
-değerlendirme süreçleri yer almaktadır.
+Sprint dokümanlarında görev dağılımları, sprint hedefleri, gereksinimler, kabul kriterleri ve koordinasyon kayıtları yer almaktadır. Ders tesliminde ayrıca her sprintin Planning, Daily Standup, Review ve Retrospektif dokümanları değerlendirilir.
+
+- [Sprint 4 yayın kabul kriterleri](docs/sprint-4/release-acceptance-criteria.md)
+- [Sprint 4 yayın kontrol listesi](docs/sprint-4/yayin-kontrol-listesi.md)
+
+**Teslim kapsamı:** Proje yönetimi simülasyonu, gereksinim ve test tasarımı, örnek prototipler ile Jira/GitHub çalışma geçmişidir. Çalışan üretim uygulaması veya canlı dağıtım kapsam dışıdır.
 
 ## 17. Proje Bağlantıları
 
@@ -306,4 +315,3 @@ Yönetim Bilişim Sistemleri Bölümü
 YBS471 Yazılım Yönetimi
 
 2026–2027 Güz Dönemi
-

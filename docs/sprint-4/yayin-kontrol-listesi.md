@@ -24,7 +24,9 @@
 - [x] Sprint 4 düzeltme PR'ı #25 onaylandı ve develop dalına birleştirildi; 10 MB sınırı ve sprint tarihleri güncellendi.
 - [x] Develop dalındaki son CI sonucu: 107 test başarılı, 0 başarısız.
 - [x] Kabul kriterlerinin doğrulama durumu [SSTP-65 dokümanında](release-acceptance-criteria.md) kayıt altına alındı.
-- [ ] Final sürümü için develop → main PR'ı incelenecek ve birleştirilecek.
+- [x] [PR #26](https://github.com/seyymacelik/staj_takip_sprinters/pull/26): yayın kabul kriterleri ve kontrol listesi develop dalına birleştirildi.
+- [x] [PR #27](https://github.com/seyymacelik/staj_takip_sprinters/pull/27): önceki Sprint 3 ve 4 teslim sürümü main dalına birleştirildi (27 Aralık).
+- [ ] Son dokümantasyon düzenlemeleri ayrı bir PR üzerinden incelenecek; bu düzenlemeler henüz main dalına aktarılmadı.
 - [ ] Main dalında son CI çalışması doğrulanacak; README ve sprint belge bağlantıları kontrol edilecek.
 - [ ] Ekip nihai akademik teslim onayını kaydedecek; istenirse v1.0.0 etiketi oluşturulacak.
 
@@ -37,7 +39,7 @@ python -m pip install pytest
 python -m pytest
 ```
 
-İncelenen son [CI çalışması](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52154851994) ve [PR #25](https://github.com/seyymacelik/staj_takip_sprinters/pull/25) sonuçları başarılıdır. Test sayısı yalnızca o çalıştırmadaki örnek testleri ifade eder.
+İncelenen son [CI çalışması](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52156478599) ve [PR #25](https://github.com/seyymacelik/staj_takip_sprinters/pull/25) sonuçları başarılıdır. Test sayısı yalnızca o çalıştırmadaki örnek testleri ifade eder.
 
 ## 4. Akademik teslim ve dağıtım planı
 
@@ -54,4 +56,4 @@ python -m pytest
 - Gerekirse hatalı birleştirme GitHub Revert işlemiyle yeni PR üzerinden geri alınır. Geçmiş commitler silinmez ve force push yapılmaz.
 - Düzeltme önce develop dalında incelenir ve test edilir; sonra yeniden main dalına aktarılır.
 
-**Mevcut durum:** Sprint 4 prototip ve test kontrolleri tamamlandı. Nihai main aktarımı ve akademik teslim onayı bekleniyor.
+**Mevcut durum:** Önceki Sprint 3 ve 4 teslim sürümü PR #27 ile main dalına alındı. Son dokümantasyon düzenlemelerinin incelemesi, güncel CI kontrolü ve akademik teslim onayı bekleniyor.

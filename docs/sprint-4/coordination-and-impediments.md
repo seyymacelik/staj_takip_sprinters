@@ -3,7 +3,7 @@
 ## Proje Bilgileri
 - **Proje:** Staj Takip Platformu (SPRINTERS)
 - **Sprint:** Sprint 4 — Raporlama ve Yayın (SSTP-11)
-- **Tarih:** 12–25 Aralık 2026
+- **Tarih:** 7–15 Aralık 2026
 - **Scrum Master:** Beyza Karabulut
 - **Jira Görevi:** SSTP-66
 

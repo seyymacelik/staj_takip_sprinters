@@ -16,7 +16,8 @@ Jira gereksinimlerini prototip dosyaları ve otomatik testlerle karşılaştırd
 | SSTP-60 | Yetkili kullanıcı staj ve başvuru istatistiklerini filtreleyebilmeli. | Durum filtreleri ve özet hesapları test edildi; dashboard veri bağlantısı ve arayüz yetkileri senaryo düzeyinde. |
 | SSTP-61 | PDF ve Excel çıktıları filtrelenen ve yetkili kayıtlarla eşleşmeli. | PDF ve Excel uyumlu CSV prototipi için tarih/durum, rol ve kayıt erişimi testleri başarılı; gerçek XLSX üretimi doğrulanmadı. |
 | SSTP-62 | Teslimde öğrenci ve danışman bildirimi, son tarihten üç gün önce hatırlatma ve tekrar gönderim engeli. | Bellek içi bildirim ve zamanlayıcı modeli mevcut; hatırlatma ve tekrar engeli test edildi. Gerçek e-posta entegrasyonu yok. |
-| SSTP-67 | PDF olmayan veya 10 MB sınırını aşan dosya reddedilmeli. | Geçersiz uzantı, başlık, içerik türü ve sınır değerleri test edildi; PR #25 ile 10 MB kuralı develop dalına alındı. |
+| SSTP-63 | Performans, güvenlik ve kullanıcı kabul senaryoları test seviyeleri ve beklenen sonuçlarıyla belgelenmeli; varsa örnek prototip testlerinin kanıtı sunulmalı. | Jira test planı ve örnek otomatik testler mevcut. Gerçek sistem kabulü, canlı güvenlik veya performans ölçümü yapılmadı; bu maddeler senaryo düzeyinde değerlendirildi. |
+| SSTP-67 | PDF olmayan veya 10 MB sınırını aşan dosya reddedilmeli. | Geçersiz uzantı, PDF başlığı, bayt içeriği ve sınır değerleri test edildi; PR #25 ile 10 MB kuralı develop dalına alındı. |
 | SSTP-68 | Geç teslim engellenmeli; yalnızca geçerli koordinatör istisnası kabul edilmeli. | Kabul senaryosu tanımlandı; yükleme modülünde bu kuralın otomatik uçtan uca testi doğrulanmadı. |
 | SSTP-69 | Boş zorunlu değerlendirme alanları kaydı engellemeli ve eksik alan belirtilmeli. | Zorunlu alan ve hata mesajı testleri başarılı. |
 | SSTP-70 | Tarih/durum filtreleri ile özet sayılar eşleşmeli; filtre sıfırlanınca genel toplam dönmeli. | Durum filtresi ve özet sayı testleri başarılı; tarih ve birleşik arayüz filtresi senaryo düzeyinde. |
@@ -28,7 +29,8 @@ Jira gereksinimlerini prototip dosyaları ve otomatik testlerle karşılaştırd
 
 - Jira Sprint 4 kayıtları Tamamlandı durumunda; bu durum proje yönetimi çalışmasının kapanışını gösterir.
 - [PR #25](https://github.com/seyymacelik/staj_takip_sprinters/pull/25): tarih ve PDF sınırı düzeltmeleri Rojat Yündemli tarafından onaylandı ve develop dalına birleştirildi.
-- [GitHub Actions – develop](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52154851994): 27 Aralık 2026 tarihinde 107 otomatik test başarılı, 0 başarısız. Bu sonuç yalnızca çalıştırılan testleri kapsar.
+- [GitHub Actions – develop](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52156478599): 27 Aralık 2026 tarihinde 107 otomatik test başarılı, 0 başarısız. Bu sonuç yalnızca çalıştırılan testleri kapsar.
+- [PR #26](https://github.com/seyymacelik/staj_takip_sprinters/pull/26): kabul kriterleri ve yayın kontrol listesi onaylanıp develop dalına birleştirildi.
 - [GitHub Issue #2](https://github.com/seyymacelik/staj_takip_sprinters/issues/2): SSTP-59 prototip test kanıtıyla kapatıldı.
 
 ## 3. Yayın onayı koşulları

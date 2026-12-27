@@ -28,7 +28,12 @@ def ozet_hesapla(ogrenci_no):
         "kalan_gun": toplam - tamamlanan,
         "gunluk_kayitlar": sorted(staj["gunler"]),
     }
-
+def gun_duzenle(kayit, yeni_gun):
+    """Öğrenci staj kaydındaki gün değerini günceller."""
+    if yeni_gun < 0:
+        raise ValueError("Gün değeri negatif olamaz.")
+    kayit["gun"] = yeni_gun
+    return kayit
 
 def staj_ozeti(talep_eden, ogrenci_no):
     if talep_eden != ogrenci_no:

@@ -3,7 +3,7 @@
 - **Proje:** Staj Takip Platformu (SPRINTERS)
 - **Sorumlu:** Rojat Yündemli
 - **Sprint:** 7–15 Aralık 2026
-- **Son kontrol:** 27 Aralık 2026
+- **Son kontrol:** 28 Aralık 2026
 - **Hedef sürüm:** v1.0.0 (akademik teslim; henüz yayımlandığı anlamına gelmez)
 
 ## 1. Sürüm ve ortam yapılandırması
@@ -26,8 +26,11 @@
 - [x] Kabul kriterlerinin doğrulama durumu [SSTP-65 dokümanında](release-acceptance-criteria.md) kayıt altına alındı.
 - [x] [PR #26](https://github.com/seyymacelik/staj_takip_sprinters/pull/26): yayın kabul kriterleri ve kontrol listesi develop dalına birleştirildi.
 - [x] [PR #27](https://github.com/seyymacelik/staj_takip_sprinters/pull/27): önceki Sprint 3 ve 4 teslim sürümü main dalına birleştirildi (27 Aralık).
-- [ ] Son dokümantasyon düzenlemeleri ayrı bir PR üzerinden incelenecek; bu düzenlemeler henüz main dalına aktarılmadı.
-- [ ] Main dalında son CI çalışması doğrulanacak; README ve sprint belge bağlantıları kontrol edilecek.
+- [x] [PR #28](https://github.com/seyymacelik/staj_takip_sprinters/pull/28): akademik teslim öncesi dokümantasyon düzenlemeleri Şeyma Çelik tarafından onaylandı ve develop dalına birleştirildi.
+- [x] [PR #29](https://github.com/seyymacelik/staj_takip_sprinters/pull/29): 27 Aralık 2026 tarihinde son teslim sürümü main dalına aktarıldı.
+- [x] Main dalındaki [CI çalışması](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52160930883) başarıyla tamamlandı. Main ve develop arasında dosya farkı bulunmadığı kontrol edildi.
+- [x] 28 Aralık tarihinde 74 hikâye, görev ve hata kaydının planlanan bitiş tarihleri ilgili sprintin bitişiyle uyumlu hale getirildi. Gerçek tamamlanma tarihleri değiştirilmedi.
+- [ ] Güncel kontrol listesi ve kabul kriterleri değişikliklerinin ekip incelemesi; Jira raporları ve teslim belgelerinin son karşılaştırması yapılacak.
 - [ ] Ekip nihai akademik teslim onayını kaydedecek; istenirse v1.0.0 etiketi oluşturulacak.
 
 ## 3. Doğrulama komutları
@@ -39,7 +42,7 @@ python -m pip install pytest
 python -m pytest
 ```
 
-İncelenen son [CI çalışması](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52156478599) ve [PR #25](https://github.com/seyymacelik/staj_takip_sprinters/pull/25) sonuçları başarılıdır. Test sayısı yalnızca o çalıştırmadaki örnek testleri ifade eder.
+[Develop CI](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52156478599) ve [main CI](https://github.com/seyymacelik/staj_takip_sprinters/actions/runs/52160930883) çalışmaları başarılıdır. 107 test bilgisi kayıt altına alınan develop çalıştırmasındaki örnek testleri ifade eder.
 
 ## 4. Akademik teslim ve dağıtım planı
 
@@ -56,4 +59,4 @@ python -m pytest
 - Gerekirse hatalı birleştirme GitHub Revert işlemiyle yeni PR üzerinden geri alınır. Geçmiş commitler silinmez ve force push yapılmaz.
 - Düzeltme önce develop dalında incelenir ve test edilir; sonra yeniden main dalına aktarılır.
 
-**Mevcut durum:** Önceki Sprint 3 ve 4 teslim sürümü PR #27 ile main dalına alındı. Son dokümantasyon düzenlemelerinin incelemesi, güncel CI kontrolü ve akademik teslim onayı bekleniyor.
+**Mevcut durum (28 Aralık 2026):** PR #28 onaylandı, PR #29 ile son teslim sürümü main dalına aktarıldı ve main CI başarılı oldu. Bu son kontrol belgesinin güncellenmesi, Jira raporlarının teslim belgeleriyle karşılaştırılması ve ekip nihai akademik teslim onayı henüz tamamlanmış sayılmaz. Üretim ortamına dağıtım yapılmamıştır.
